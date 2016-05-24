@@ -1,5 +1,3 @@
-Welcome to the GoAws wiki!
-
 ## Project Status
 
 ### 23 May 2016:
